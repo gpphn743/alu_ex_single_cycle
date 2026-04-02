@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Verilog
+valu
+Z1 !s110 1775117867
+!i10b 1
+!s100 @cbJm0Q^IzbHhTa4hn_cX2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IV;4KF35dzZU<VMBR[zDnZ1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1775114602
+8D:/Verilog/rtl/alu.v
+FD:/Verilog/rtl/alu.v
+!i122 4
+L0 1 39
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1775117866.000000
+!s107 D:/Verilog/tb/tb_alu.v|D:/Verilog/rtl/alu.v|
+Z6 !s90 -reportprogress|300|D:/Verilog/rtl/alu.v|D:/Verilog/tb/tb_alu.v|
+!i113 1
+Z7 tCvgOpt 0
+vtb_alu
+R1
+!i10b 1
+!s100 c3=FmNGl6=7<RJ0DZCz7K1
+R2
+Izb^I2CiziC=Jf8i8kDFRd0
+R3
+R0
+w1775117856
+8D:/Verilog/tb/tb_alu.v
+FD:/Verilog/tb/tb_alu.v
+!i122 4
+L0 3 74
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 D:/Verilog/tb/tb_alu.v|D:/Verilog/rtl/alu.v|
+R6
+!i113 1
+R7
